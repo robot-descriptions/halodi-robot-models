@@ -1,0 +1,25 @@
+{
+  "name": "com.halodi.halodi-robot-models",
+  "version": "2.4.0",
+  "displayName": "Halodi Robot Models",
+  "description": "Unity version of Halodi robot models",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Halodi/halodi-robot-models"
+  },
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Halodi",
+    "email": "jesper@halodi.com",
+    "url": "http://www.halodi.com"
+  },
+  "publishConfig": {
+    "registry": "https://artifacts.halodi.com/repository/upm-open-source-production/"
+  },
+  "keywords": [],
+  "hideInEditor": false,
+  "type": "template",
+  "dependencies": {
+    "com.halodi.robot-physics": "1.0.0"
+  }
+}

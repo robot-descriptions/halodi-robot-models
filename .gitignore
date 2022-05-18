@@ -1,0 +1,8 @@
+*swp
+
+**/build
+**/cbuild
+**/.gradle
+/.project
+/.classpath
+.settings
